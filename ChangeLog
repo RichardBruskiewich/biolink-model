@@ -1,5 +1,228 @@
 CHANGES
 =======
+4.3.6
+----
+## What's Changed
+* Fix Claude action authentication to use github_token instead of OAuth app by @Copilot in https://github.com/biolink/biolink-model/pull/1651
+* Ctkp additions by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1652
+* add chembl specific terms to chemicalentity by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1653
+* fix date to string because input data isn't a date by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1654
+* add missing edge properties for DAKP by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1655
+* Dgidb updates by @colleenXu in https://github.com/biolink/biolink-model/pull/1656
+* Ctd round 2 additions by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1658
+
+**Full Changelog**: https://github.com/biolink/biolink-model/compare/v4.3.5...v4.3.6
+
+4.3.5
+----
+## What's Changed
+* Add species context qualifier to ChemicalToChemicalAssociation species context qualifier by @mbrush in https://github.com/biolink/biolink-model/pull/1637
+* added feature names to Association slots by @RichardBruskiewich in https://github.com/biolink/biolink-model/pull/1638
+* Extend attributes.yaml with DGIdb properties by @mbrush in https://github.com/biolink/biolink-model/pull/1640
+* Add intact confidence value attribute by @mbrush in https://github.com/biolink/biolink-model/pull/1641
+* make supporting study method type multivalued by @mbrush in https://github.com/biolink/biolink-model/pull/1642
+* add clinical trial properties needed for CTKP by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1643
+* adjust ChemicalGeneInteractionAssociation by @colleenXu in https://github.com/biolink/biolink-model/pull/1639
+* add 'taxon' node property by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1644
+* revised-exposures-class-models by @RichardBruskiewich in https://github.com/biolink/biolink-model/pull/1646
+* Chembl ingest by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1648
+
+
+4.3.4
+----
+## What's Changed
+* has supporting study result should be plural for model semantic consistency by @RichardBruskiewich in https://github.com/biolink/biolink-model/pull/1632
+* study-result-model by @RichardBruskiewich in https://github.com/biolink/biolink-model/pull/1636
+* affects response to fixes by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1628
+**Full Changelog**: https://github.com/biolink/biolink-model/compare/v4.3.3...v4.3.4
+
+4.3.3
+----
+## What's Changed
+* Added one slightly broader mixin (gene or gene product or gene family) plus an additional set of Association definitions to support extra broad stroke biological relationships for the Panther ingest (from gene classifications parsed in by automat-panther) by @RichardBruskiewich in https://github.com/biolink/biolink-model/pull/1610
+* Added missing biolink association "biological process or activity to gene or gene product or gene family association" by @RichardBruskiewich in https://github.com/biolink/biolink-model/pull/1611
+* add chemical affects biological entity association and refactor chemi… by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1614
+* Clinical trials 1 2 by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1615
+* Slots for automat by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1616
+* Update attributes.yaml by @mbrush in https://github.com/biolink/biolink-model/pull/1617
+* Add mutant_form tform  or variant enum by @mbrush in https://github.com/biolink/biolink-model/pull/1620
+* deprecate 'assesses' / 'was tested for effect on' by @mbrush in https://github.com/biolink/biolink-model/pull/1622
+* Curies version bump by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1626
+* Fixing issues with `affects_response_to` predicates by @mbrush in https://github.com/biolink/biolink-model/pull/1625
+* Added ICEES related Study Result class and slots, with some rearrangement in definition ordering for readability by @RichardBruskiewich in https://github.com/biolink/biolink-model/pull/1629
+**Full Changelog**: https://github.com/biolink/biolink-model/compare/v4.3.2...v4.3.3
+
+4.2.6-rc5
+----
+* Add FMA by @cbizon in https://github.com/biolink/biolink-model/pull/1554
+* Bump jinja2 from 3.1.4 to 3.1.6 by @dependabot in https://github.com/biolink/biolink-model/pull/1553
+* Release candidate v4.2.6 rc5 by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1556
+
+4.2.5
+----
+* Update biolink-model.yaml for CTKP requirements by @mbrush in https://github.com/biolink/biolink-model/pull/1526
+* Remove if absent annotations causing downstream issues in python dataclasses by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1528
+* Add disease context qualifier (to the right place this time) by @kevinschaper in https://github.com/biolink/biolink-model/pull/1529
+* ready the repo for release by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1530
+* Predicate inverses & tests by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1532
+* Move disease_context_qualifier up to a higher level mixin by @kevinschaper in https://github.com/biolink/biolink-model/pull/1533
+* add subject/object specialization qualifier to help represent extensions in MAXO and GO-CAM by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1534
+* Add species context qualifier to macromolecular machine association mixin by @kevinschaper in https://github.com/biolink/biolink-model/pull/1535
+
+4.2.5-rc2
+----
+* disease_context_qualifier additions [Kevin Schaper]
+
+4.2.5-rc1
+-----
+* remove if_absent annotations on KL/AT that result in downstream enumeration errors in python dataclasses
+representation of the model, see: https://github.com/linkml/linkml/pull/2329 and associated ticket for more details
+
+4.2.4
+-----
+* regenerating artifacts
+* adding disease_context_qualifier
+* note: 4.2.3 tag in Biolink is missing key artifacts; this release fixes those issues and updates version info
+
+
+4.2.2
+-----
+* Bump requests from 2.31.0 to 2.32.0 by @dependabot in https://github.com/biolink/biolink-model/pull/1508
+* fix: flip domain/range for top-level "treats" predicates by @colleenXu in https://github.com/biolink/biolink-model/pull/1512
+* Add a description to AgentTypeEnum by @nicholsn in https://github.com/biolink/biolink-model/pull/1510
+* Bump urllib3 from 2.1.0 to 2.2.2 by @dependabot in https://github.com/biolink/biolink-model/pull/1513
+* Bump certifi from 2023.11.17 to 2024.7.4 by @dependabot in https://github.com/biolink/biolink-model/pull/1518
+* Bump zipp from 3.17.0 to 3.19.1 by @dependabot in https://github.com/biolink/biolink-model/pull/1519
+* Bump setuptools from 69.0.2 to 70.0.0 by @dependabot in https://github.com/biolink/biolink-model/pull/1520
+* restore enumeration to use just for denormalized node properties for … by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1506
+* make necessary changes to id_prefixes for chemical entity hierarchy by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1500
+* TRAPI multi-CURIE query use cases semantics by @RichardBruskiewich in https://github.com/biolink/biolink-model/pull/150
+
+4.2.1
+-----
+* administered_to, associated_with moved back to related_to in top level yaml
+* make sure treats hierarchy (mixin or not) has its ancestry in "related_to" - Richard B.
+* add "url" property to the model to support MolePro, non-curie expandable cross references. - Larry C.
+* add two statistical properties p-value and adjusted p-value to association class for use in Monarch KG. - Kevin S.
+* bump jinja2 from 3.1.3 to 3.1.4 - dependabot
+* bump tqdm from 4.66.1 to 4.66.3 - dependabot
+* add RO:0004029 narrow mapping to has_phenotype predicate to support Mondo KG - Kevin S.
+
+4.2.0
+-----
+* infores catalog has now moved to its own repository.
+* onset is reintroduced to ONLY support HP disease-> phenotype annotations, not "treats" associations.
+* Knowledge level agent type new dir by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1470
+* check links in doc by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1465
+* Fix category type for pydantic generated models, remove pydantic 1 generation by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1468
+* Update links and autogenerated artifacts in README.md by @deepakunni3 in https://github.com/biolink/biolink-model/pull/1476
+* fix mislabeled ranges to domain by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1475
+* relaxed mappings for a couple of chemicals, made them mappings of Che… by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1474
+* remove skos:relatedMatch as an exact mapping to biolink relate… by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1473
+* fix order of prefixes for small molecule and chemical entity by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1471
+* Adds knowledge_level and agent_type as association slots, makes them required and sets a default value. by @kevinschaper
+
+4.1.6
+-----
+- remove commas from inverse mixin predicate
+- remove rdf:label from in_taxon_ property - Kevin Schaper
+https://github.com/biolink/biolink-model/compare/v4.1.5...v4.1.6
+
+
+4.1.5
+-----
+- clean up spell config, extend contraindicated to include biological process, add mappings by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1461
+https://github.com/biolink/biolink-model/compare/v4.1.4...v4.1.5
+
+4.1.4
+-----
+- Update README.md by @baig in #1449
+- adding inverses for treats hierarchy not currently inversed by @sierra-moxon in #1460
+https://github.com/biolink/biolink-model/compare/v4.1.3...v4.1.4
+
+4.1.3
+-----
+- Remove explicit rdflib dependency by @kevinschaper in #1459
+https://github.com/biolink/biolink-model/compare/v4.1.2...v4.1.3
+
+4.1.2
+-----
+- Bump jinja2 from 3.1.2 to 3.1.3 by @dependabot in #1446
+- Add frequency quantifier mixin to disease to phenotypic feature association by @kevinschaper in #1451
+- Exploring Agent/Service Provider infores updates Jan2024 by @colleenXu in #1450
+https://github.com/biolink/biolink-model/compare/v4.1.1...v4.1.2
+
+4.1.1
+-----
+- Add RO mapping for gene/condition relations by @cbizon in #1443
+- fix whitespace issues by @gprice1129 in #1441
+- Adding 'phenotypic feature to disease association' plus related mixins by @RichardBruskiewich in #1444
+- Documentation bug fixes and adding more examples and visualizations to help with the treats migration by @sierra-moxon in #1445
+
+https://github.com/biolink/biolink-model/compare/v4.1.0...v4.1.1
+
+4.1.0
+-----
+Summary: 4.1.0 implements the "treats" refactoring work, making "treats" a mixin. To view the new predicate
+hierarchy around this "treats" refactoring, please see https://biolink.github.io/biolink-model/treats_dag.html.
+This release also includes a number of bug fixes and documentation updates.
+
+## What's Changed
+* ubergraph and sri-reference-kg/monarchinitiative infores updates by @EvanDietzMorris in https://github.com/biolink/biolink-model/pull/1428
+* Add infores validation checks to PRs and makefile target  by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1434
+* add canonical flag to superclass of by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1433
+* make subclass of an inverse of superclass of by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1435
+* make changes according to https://docs.google.com/spreadsheets/d/12SP… by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1436
+* Adds infores:aop-cam (Adverse Outcome Pathways Casual Activity Models) by @gaurav in https://github.com/biolink/biolink-model/pull/1437
+* Treats visualization graph including mixins by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1439
+* "max predicate approach" for refactoring "treats" by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1328
+* Dec 2023 infores updates for Service Provider/BTE by @colleenXu in https://github.com/biolink/biolink-model/pull/1429
+* add context at beginning, fix some awkward wording of "using the modeling language documentation" by @nlharris in https://github.com/biolink/biolink-model/pull/1438
+**Full Changelog**: https://github.com/biolink/biolink-model/compare/v4.0.0...v4.1.0
+
+4.0.0
+-----
+Summary: 4.0.0 is a major release that includes many changes to the documentation for Biolink Model as well
+as the reorganization of the repository to support the new documentation structure and comply with LinkML best
+practices.  The model itself has not changed significantly, but the documentation has been updated to reflect
+the current state of the model, and includes new visualizations of the model, additional text-based documentation,
+and a new gh-pages documentation layout.
+
+3.6.0
+-----
+## What's Changed
+* Removed auto deployment of documentation and artifacts in prep for doc refactor release
+* adding aspect qualifier enums by @EvanDietzMorris in https://github.com/biolink/biolink-model/pull/1380
+* update name for gtrx infores source to match BTE's name. by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1384
+* reorder id_prefixes for small molecule, fixes #1375 by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1376
+* Update infores_catalog.yaml by @beasleyjonm in https://github.com/biolink/biolink-model/pull/1389
+* PFCOR->PFOCR by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1385
+* Bump certifi from 2023.5.7 to 2023.7.22 by @dependabot in https://github.com/biolink/biolink-model/pull/1382
+* Created new class GeneAffectsChemicalAssociation with qualifiers by @RichardBruskiewich in https://github.com/biolink/biolink-model/pull/1388
+* Cx infores edits by @colleenXu in https://github.com/biolink/biolink-model/pull/1391
+* Update understanding-the-model.md by @pabloDumas in https://github.com/biolink/biolink-model/pull/1394
+* Fix answer appraiser infores by @maximusunc in https://github.com/biolink/biolink-model/pull/1396
+* Chemical prefixes - propagate id_prefixes down the chemical entity hierarchy by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1398
+* Bump urllib3 from 2.0.2 to 2.0.6 by @dependabot in https://github.com/biolink/biolink-model/pull/1397
+* Fix foodb prefixes by @cbizon in https://github.com/biolink/biolink-model/pull/1399
+* Update xref URL for infores:arax in infores_catalog.yaml by @saramsey in https://github.com/biolink/biolink-model/pull/1403
+* add pydantic-v2 model by @glass-ships in https://github.com/biolink/biolink-model/pull/1404
+* Bump urllib3 from 2.0.2 to 2.0.7 by @dependabot in https://github.com/biolink/biolink-model/pull/1400
+* add semantic map to STY:T167, fixes #1370 by @sierra-moxon in https://github.com/biolink/biolink-model/pull/1406
+* Add qualifier to Association by @kevinschaper in https://github.com/biolink/biolink-model/pull/1407
+* Bump urllib3 from 2.0.2 to 2.0.7 by @dependabot in https://github.com/biolink/biolink-model/pull/1409
+* Adds `deprecated` as a node property slot added to `biolink:Entity` by @kevinschaper in https://github.com/biolink/biolink-model/pull/1421
+* Update infores_catalog.yaml by @karafecho in https://github.com/biolink/biolink-model/pull/1422
+* Update infores_catalog.yaml by @karafecho in https://github.com/biolink/biolink-model/pull/1423
+
+## New Contributors
+* @pabloDumas made their first contribution in https://github.com/biolink/biolink-model/pull/1394
+* @maximusunc made their first contribution in https://github.com/biolink/biolink-model/pull/1396
+* @saramsey made their first contribution in https://github.com/biolink/biolink-model/pull/1403
+* @glass-ships made their first contribution in https://github.com/biolink/biolink-model/pull/1404
+
+**Full Changelog**: https://github.com/biolink/biolink-model/compare/v3.5.4...v3.6.0
+
 3.5.4
 -----
 Summary: infores catalog URL replacements with TranslatorWiki pages, and a few new infores entries.
@@ -125,7 +348,7 @@ remove singular_name from attributes
 3.2.6
 -----
 some minor fixes to infores URL properties
-add denormalized edge properties to association class to support KGX SQLlite sink
+add denormalized edge properties to association class to support KGX sqlite sink
 
 3.2.5
 -----
@@ -142,7 +365,7 @@ deprecate a few infores entries for automat KGs no longer in use.
 3.2.2
 ----
 several new infores parameters added
-repalced smart-api URLs in the infores registry with github projects where possible
+replaced smart-api URLs in the infores registry with github projects where possible
 added support for reasoner-validator to validate retrieval source object
 
 3.2.1
@@ -296,7 +519,7 @@ Update actions to use github user
 2.2.10
 ------
 mapping fixes - remove obsolete mappings, swap text based mappings with ids where applicable
-add associated with predicate along with associated with sensitivity to predicates. 
+add associated with predicate along with associated with sensitivity to predicates.
 
 2.2.9
 -----
@@ -421,7 +644,7 @@ Added predicates for increase/decrease expression predicates, opposite of predic
 domain for treats and transcription/translation predicates
 Domain/range changes for 'interacts with' predicate
 Add owlstart enumerations for logical interpretations
-Fixed part of the documentation bug for 'types' (linkml changes in progress), added environmental context 
+Fixed part of the documentation bug for 'types' (linkml changes in progress), added environmental context
 as another doc fix
 Bump urllib to 1.26.3
 Added last broad mappings from wikidata to the model
